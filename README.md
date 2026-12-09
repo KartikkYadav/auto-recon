@@ -53,11 +53,19 @@ sudo apt install -y nmap nikto whatweb dirsearch nuclei
 
 > You can run with `--skip-missing` to skip any tool that isn't installed.
 
+### Installation
+
+```bash
+git clone https://github.com/KartikkYadav/auto-recon.git
+cd auto-recon
+```
+
 ### Python dependencies
 
 ```bash
 python3 -m pip install -r requirements.txt
 ```
+
 
 ## Usage
 
